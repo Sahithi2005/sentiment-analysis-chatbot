@@ -23,3 +23,6 @@ Kaggle's *Twitter US Airline Sentiment* (`Tweets.csv`, 3 classes):
 ```bash
 python -m sentiment_bot.cli_train --csv data/Tweets.csv --text-col text --label-col airline_sentiment
 ```
+
+## Dataset
+Source, size and download steps: [`data/README.md`](data/README.md).
